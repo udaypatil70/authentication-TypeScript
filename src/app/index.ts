@@ -1,10 +1,11 @@
-import expres from "express";
+import express from "express";
 import type { Express } from "express";
 
 export function createApplication(): Express {
-  const app = expres()
+  const app = express()
 
 // middlewares
+app.use(express.json())
 
 
 
